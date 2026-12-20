@@ -1,0 +1,9 @@
+[browser]
+gatherUsageStats = false
+
+[client]
+showErrorDetails = "none"
+
+[server]
+headless = true
+maxMessageSize = 5
