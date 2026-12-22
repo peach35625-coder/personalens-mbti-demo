@@ -56,7 +56,7 @@ def clean_and_mask_text(raw_text: str):
     return masked_joined, caught_keywords, cleaned_posts
 
 
-def extract_stylometric_df(raw_text: str, masked_text: str) -> pd.DataFrame:
+def extract_stylometric_df(raw_text: str, masked_text: str, cleaned_posts=None) -> pd.DataFrame:
     """
     萃取與訓練期完全一致的 11 維寫作風格特徵 DataFrame（Shape: (1, 11)）。
     """
